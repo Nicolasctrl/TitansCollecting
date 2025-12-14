@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TitansCollecting - Contact</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/contact.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo">TitansCollecting</a>
+        <div class="site-title">TitansCollecting</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="page-title">Contacteer Ons</h1>
+        
+        <div class="contact-grid-container">
+
+            <section class="contact-form-section">
+                <h2>Stuur een bericht</h2>
+                <p>Heeft u vragen over onze producten, uw bestelling, of wilt u contact opnemen met de websitebouwer? Vul het onderstaande formulier in.</p>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="naam">Naam van de verzender:</label>
+                        <input type="text" id="naam" name="naam" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mailadres van de verzender:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="doelgroep">Ik wil contact opnemen met:</label>
+                        <select id="doelgroep" name="doelgroep" required>
+                            <option value="" disabled selected>Kies een contactpersoon</option>
+                            <option value="webshop">Verantwoordelijke webshop</option>
+                            <option value="bouwer">Websitebouwer</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bericht">Uw Vraag:</label>
+                        <textarea id="bericht" name="bericht" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Verstuur Bericht</button>
+                </form>
+                
+                <p class="success-message" style="display:none;">Bedankt voor uw bericht! We nemen spoedig contact met u op.</p>
+            </section>
+            
+            <section class="contact-map-section">
+                <h2>Vind Ons</h2>
+                <p>Onze twee fictieve locaties waar je je bestelling kunt afhalen of onze collectie kunt bewonderen.</p>
+                <div id="leaflet-map" class="map-container">
+                    </div>
+            </section>
+            
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TitansCollecting | Alle rechten voorbehouden.</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20n6a9T2EjsUm0aKWHuASq8w+IyJbT/7cT9n0v0BwW0="
+     crossorigin=""></script>
+    
+    <script src="js/map.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>

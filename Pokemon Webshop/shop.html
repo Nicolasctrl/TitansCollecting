@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TitansCollecting - Onze Shop</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <a href="index.html" class="logo">TitansCollecting</a>
+        <div class="site-title">TitansCollecting</div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 class="page-title">Ontdek Onze Collectie</h1>
+        
+        <aside class="sidebar-info">
+            
+            <section class="shopping-cart-preview">
+                <h3>🛍️ Winkelwagen</h3>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th class="text-right">Totaal</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items">
+                        </tbody>
+                    <tfoot id="cart-totals">
+                        </tfoot>
+                </table>
+                <p id="empty-cart-message" class="empty-message">Je winkelwagen is leeg.</p>
+                <div class="cart-actions">
+                    <button id="clear-cart-btn" class="btn clear-btn">Winkelwagen Leegmaken</button>
+                    <button id="checkout-btn" class="btn checkout-btn">Afrekenen</button>
+                </div>
+            </section>
+            
+            <section class="wishlist-preview">
+                <h3>⭐ Wishlist</h3>
+                <table class="wishlist-table">
+                    <tbody id="wishlist-items">
+                        </tbody>
+                    <tfoot id="wishlist-totals">
+                        </tfoot>
+                </table>
+                <p id="empty-wishlist-message" class="empty-message">Je wishlist is leeg.</p>
+                <button id="wishlist-to-cart-btn" class="btn transfer-btn">Alles naar winkelwagen</button>
+            </section>
+        </aside>
+        
+        <section class="product-list">
+            </section>
+        
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2025 TitansCollecting | Alle rechten voorbehouden.</p>
+    </footer>
+
+    <script src="js/validation.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
